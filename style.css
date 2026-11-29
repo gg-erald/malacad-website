@@ -66,7 +66,7 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 15px 0;
+    padding: 15px 9px 15pxs;
 }
 
 .logo{
@@ -76,15 +76,15 @@ header{
     text-decoration: none;
 }
 
-nav ul{
+nav {
     display: flex;
     flex-wrap: wrap;
     list-style: none;
     margin: 0;
-    padding: 0;
+    padding: 8px;
 }
 
-nav li {
+a {
     margin-left: 15px;
 }
 
@@ -97,6 +97,7 @@ nav a{
 nav a:hover{
     color: #75B9FF;
 }
+
 /**/
 /* HERO section */
 /**/
