@@ -53,7 +53,6 @@ section{
 
 /**/
 /* da hHEADER */
-/**/
 
 header{
     background-color: #111820;
@@ -84,6 +83,11 @@ nav {
     padding: 8px;
 }
 
+<<<<<<< HEAD
+=======
+/**/
+
+>>>>>>> c6a529b6f712e1f5b3eb15e6f2d14ef1a3b6464c
 a {
     margin-left: 15px;
 }
@@ -248,15 +252,4 @@ summary{
     color: #f5f7fa;
     font-weight: bold;
     cursor: pointer;
-}
-
-/*fuuter*/
-footer{
-    border-top: 1px solid #263343;
-    padding: 30px 0;
-    text-align: center;
-}
-
-.small-text{
-    font-size: 14px; 
 }
