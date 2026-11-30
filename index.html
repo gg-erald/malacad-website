@@ -8,9 +8,8 @@
 </head>
 
 <body>
-
     <header>
-        <div class="site-header">
+        <div class="header-content">
             <a href ="#home" class="logo">CatchUp Protocol</a>
             <nav>
                 <a href="#home" class="nbutton">Home</a>
@@ -165,6 +164,32 @@
             </div>
         </section>
 
+        <section id="plan-builder">
+            <div class="container small-container">
+                <h2>Build a Plan</h2>
+                <p>Add your tasks and the page sorts them by deadline. Your plan is saved in this browser only.</p>
+                <form id="task-form" class="box builder-form">
+                    <label for="task-name">Task</label>
+                    <input id="task-name" type="text" placeholder="e.g. Math worksheet 4" required>
+
+                    <label for="task-deadline">Deadline</label>
+                    <input id="task-deadline" type="date" required>
+
+                    <label for="task-minutes">Minutes needed</label>
+                    <input id="task-minutes" type="number" min="5" step="5" value="30" required>
+
+                    <button type="submit" class="button">Add task</button>
+                </form>
+                <div class="progress" aria-hidden="true">
+                    <div id="progress-bar" class="progress-fill"></div>
+                </div>
+                <p id="plan-summary" aria-live="polite"></p>
+                <ul id="task-list" class="task-list"></ul>
+                <p id="plan-empty">No tasks yet. Add your first one above.</p>
+                <button id="clear-plan" type="button" class="button button-outline" hidden>Clear all</button>
+            </div>
+        </section>
+
         <!--RESOURCES-->
         <section id="resources" class="dark-section">
             <div class="container">
@@ -193,6 +218,7 @@
                             <li><a href="https://www.coursera.org/learn/learning-how-to-learn" target="_blank">Learning How to Learn</a>: a course on study techniques</li>
                         </ul>
                     </div>
+                </div>
             </div>
         </section>
 
@@ -227,7 +253,7 @@
 
         <!--ABOUT-->
         <section id="about" class="dark-section">
-            <div class="container small-small container">
+            <div class="small-container">
                 <h2>About CatchUp Protocol</h2>
                 <p>CatchUp Protocol is a proposed learning recovery service for students who are falling behind or struggling with piled-up requirements.
                     It supports learners at different educational levels, as well as independent learners who want to organize their own study.</p>
@@ -275,9 +301,10 @@
         </section>
     </main>
 
-    <foooter>
+    <footer>
         <p>CatchUp Protocol: Fall behind. Move forward</p>
-        <p class="small-text">Website proposal and landing page by Gerald Malacad, 2026.</p>
-    </foooter>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html> 
