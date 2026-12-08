@@ -27,7 +27,6 @@ taskForm.addEventListener("submit", function (event) {
         return;
     }
 
-    console.log("Form Submitted!");
     let name = taskName.value;
     let deadline = taskDeadline.value;
     let minutes = Number(taskMinutes.value);
@@ -44,7 +43,6 @@ saveTasks();
 displayTasks();
 taskForm.reset();
 
-console.log(task);
 });
 
 function loadTasks() {
