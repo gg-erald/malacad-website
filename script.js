@@ -159,6 +159,7 @@ function displayTasks() {
     }
 
     planSummary.textContent = completedTasks + " out of " + totalTasks + " tasks completed (" + progressPercentage + "%)";
+    progressBar.style.width = progressPercentage + "%"; 
 
 }
 
