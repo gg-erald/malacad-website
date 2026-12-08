@@ -77,9 +77,11 @@ function displayTasks() {
 
     if (tasks.length === 0) {
             planEmpty.hidden = false;
+            clearPlan.hidden = true;
         }
     else {
         planEmpty.hidden = true;
+        clearPlan.hidden = false;
         }
 
     let completedTasks = 0;
@@ -162,6 +164,12 @@ function displayTasks() {
     progressBar.style.width = progressPercentage + "%"; 
 
 }
+
+clearPlan.addEventListener("click", function() {
+    tasks = [];
+    saveTasks();
+    displayTasks();
+});
 
 // for loading the previous tasks and displaying them when site's opened
 loadTasks();
