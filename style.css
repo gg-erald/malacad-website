@@ -256,3 +256,94 @@ footer{
     padding: 12px;
     text-align: center;
 }
+
+/*Plan Builder*/
+
+/*task list*/
+.task-list{
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+.task-list li{
+    background-color: #263343;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #344456;
+}
+
+.task-list li span {
+    color: #f5f7fa;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.task-list li p {
+    color: #AAB6C2;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.task-list input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #75b9ff;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.task-list button {
+    background-color: transparent;
+    color: #ff8a8a;
+    border: 1px solid #ff8a8a;
+    padding: 5px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.task-list button:hover {
+    background-color: #3a252b;
+}
+
+/*task status*/
+.task-list li p:last-child {
+    font-weight: bold;
+}
+
+/* Progress bar */
+.progress {
+    width: 100%;
+    height: 10px;
+    background-color: #263343;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #75B9FF;
+    border-radius: 10px;
+}
+
+#plan-summary {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #AAB6C2;
+}
+
+/*empty plan message*/
+#plan-empty {
+    color: #AAB6C2;
+    text-align: center;
+    padding: 20px;
+    background-color: #263343;
+    border-radius: 8px;
+}
+
+/* Clear plan button */
+#clear-plan {
+    margin-top: 15px;
+}
