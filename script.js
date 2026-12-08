@@ -12,9 +12,18 @@ const clearPlan = document.getElementById("clear-plan");
 
 let tasks = [];
 
+function saveTasks() {
+    localStorage.setItem("tasks", JSON.stringify(tasks));
+}
+
 
 taskForm.addEventListener("submit", function (event) {
     event.preventDefault();
+
+    if (taskName.value.trim() === "" ) {
+        alert("Please enter a task name.");
+        return;
+    }
 
     console.log("Form Submitted!");
     let name = taskName.value;
@@ -28,22 +37,31 @@ taskForm.addEventListener("submit", function (event) {
         completed: false
     }
 
-
 tasks.push(task); 
+saveTasks();
 displayTasks();
+taskForm.reset();
 
 console.log(task);
-
-
 });
+
 
 function displayTasks() {
     taskList.innerHTML = "";
+
+    if (tasks.length === 0) {
+            planEmpty.hidden = false;
+        }
+        else {
+            planEmpty.hidden = true;
+        }
 
     for (let i = 0; i < tasks.length; i++) {
         let taskItem = document.createElement("li");
         taskItem.textContent = tasks[i].name;
         taskList.appendChild(taskItem);
+
+        
     }
 }
 
