@@ -85,6 +85,26 @@ function displayTasks() {
     for (let i = 0; i < tasks.length; i++) {
         let taskItem = document.createElement("li");
 
+        let today = new Date();
+        today.setHours(0, 0, 0, 0);
+
+        let deadlineDate = new Date (tasks[i].deadline + "T00:00:00");
+
+        let taskStatus;
+
+        if (tasks[i].completed === true) {
+            taskStatus = "Completed";
+        }
+        else if (deadlineDate < today) {
+            taskStatus = "Overdue";
+        }
+        else {
+            taskStatus = "Pending";
+        }
+
+        let taskStatusText = document.createElement("p");
+        taskStatusText.textContent = "Status: " + taskStatus;
+
         let deleteButton = document.createElement("button");
         deleteButton.textContent = "Delete";
 
@@ -94,7 +114,7 @@ function displayTasks() {
             saveTasks();
             displayTasks();
         });
-        
+
         let taskCheckbox = document.createElement("input");
         taskCheckbox.type = "checkbox";
         taskCheckbox.checked = tasks[i].completed;
@@ -103,6 +123,7 @@ function displayTasks() {
             tasks[i].completed = taskCheckbox.checked;
 
             saveTasks();
+            displayTasks();
         });
 
         let taskDeadlineText = document.createElement("p");
@@ -121,6 +142,7 @@ function displayTasks() {
         taskItem.appendChild(deleteButton);
         taskItem.appendChild(taskDeadlineText);
         taskItem.appendChild(taskMinutesText);
+        taskItem.appendChild(taskStatusText);
 
         taskList.appendChild(taskItem);
 
