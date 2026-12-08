@@ -78,9 +78,12 @@ function displayTasks() {
     if (tasks.length === 0) {
             planEmpty.hidden = false;
         }
-        else {
-            planEmpty.hidden = true;
+    else {
+        planEmpty.hidden = true;
         }
+
+    let completedTasks = 0;
+    let totalTasks = tasks.length;
 
     for (let i = 0; i < tasks.length; i++) {
         let taskItem = document.createElement("li");
@@ -94,6 +97,7 @@ function displayTasks() {
 
         if (tasks[i].completed === true) {
             taskStatus = "Completed";
+            completedTasks++;
         }
         else if (deadlineDate < today) {
             taskStatus = "Overdue";
@@ -147,6 +151,15 @@ function displayTasks() {
         taskList.appendChild(taskItem);
 
     }
+
+    let progressPercentage = 0;
+
+    if (totalTasks > 0) {
+        progressPercentage = Math.round((completedTasks / totalTasks) * 100);
+    }
+
+    planSummary.textContent = completedTasks + " out of " + totalTasks + " tasks completed (" + progressPercentage + "%)";
+
 }
 
 // for loading the previous tasks and displaying them when site's opened
