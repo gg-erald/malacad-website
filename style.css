@@ -52,6 +52,10 @@ section{
     background-color: #1a232e;
 }
 
+.highlight{
+    color: #707780;
+}
+
 /**/
 /* da hHEADER */
 
@@ -117,8 +121,11 @@ nav a:hover{
     flex: 1;
 }
 
-.hero-box{
+.hero-box ul {
     flex: 1;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 .status{
@@ -184,9 +191,9 @@ nav a:hover{
     min-width: 220px;
 }
 
-.box:hover{
+/*.box:hover{
     border-bottom: 3px solid #75b9ff;
-}
+}*/
 
 .icon{
     width: 24px;
@@ -205,6 +212,38 @@ nav a:hover{
     border-radius: 50%;
     font-weight: bold;
 }
+
+
+/* Philosophical Reflection */
+.reflection{
+    margin-top: 40px;
+    padding: 20px 25px;
+    border-left: 3px solid #75B9FF;
+}
+
+.reflection-label{
+    color: #75B9FF;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.reflection blockquote{
+    margin: 0;
+    max-width: 850px;
+    color: #F5F7FA;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.reflection-author{
+    color: #AAB6C2;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
 
 /* coloring the labels */
 .red{
@@ -350,4 +389,104 @@ footer{
 /* Clear plan button */
 #clear-plan {
     margin-top: 15px;
+}
+
+
+/* Mobile Layout */
+@media screen and (max-width: 768px) {
+
+    /* General */
+    .container,
+    .small-container {
+        width: 90%;
+    }
+
+    section {
+        padding: 45px 0;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    /* Header and Navigation */
+    .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    nav {
+        width: 100%;
+        gap: 10px 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    /* Hero Section */
+    .hero {
+        min-height: auto;
+        padding: 55px 0;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 25px;
+    }
+
+    .lead {
+        font-size: 16px;
+    }
+
+    /* Cards */
+    .cards {
+        flex-direction: column;
+    }
+
+    .cards .box {
+        width: 100%;
+    }
+
+    /* Reflection */
+    .reflection {
+        padding: 15px;
+    }
+
+    .reflection blockquote {
+        font-size: 19px;
+    }
+
+    /* Buttons */
+    .button {
+        padding: 10px 18px;
+    }
+
+    /* Plan Builder */
+    .builder-form input {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 12px;
+    }
+
+    .builder-form label {
+        display: block;
+    }
+
+    /* Task List */
+    .task-list li span {
+        font-size: 16px;
+    }
+
+    /* Images */
+    img {
+        max-width: 100%;
+    }
+
 }
